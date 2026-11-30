@@ -2,1059 +2,797 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Priyanshu Sarangi - Cybersecurity Portfolio">
-  <title>Priyanshu Sarangi | Cybersecurity Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priyanshu Sarangi | Cybersecurity Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
 
-  <style>
-    :root {
-      --white: #ffffff;
-      --light: #f4f8fc;
-      --navy: #142b4a;
-      --blue: #1769aa;
-      --cyan: #00a6c7;
-      --muted: #64748b;
-      --border: #e2eaf2;
-      --shadow: 0 8px 28px rgba(25,55,90,.07);
-    }
+body {
+    background: #ffffff;
+    color: #172b4d;
+    line-height: 1.6;
+}
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
 
-    body {
-      background: var(--white);
-      color: var(--navy);
-      font-family: 'Inter', sans-serif;
-      line-height: 1.7;
-    }
+header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+nav {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
 
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #123b65;
+}
 
-    /* NAVBAR */
+.logo span {
+    color: #1685d1;
+}
 
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255,255,255,.96);
-      backdrop-filter: blur(15px);
-      border-bottom: 1px solid var(--border);
-    }
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
 
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #1685d1;
+}
+
+.hero {
+    background: linear-gradient(135deg, #f3f9ff, #ffffff);
+    padding: 105px 0;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: #e2f1ff;
+    color: #0969ad;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+    color: #102c4c;
+}
+
+.hero h1 span {
+    color: #1685d1;
+}
+
+.hero p {
+    color: #64748b;
+    font-size: 17px;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: #1479bd;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0b5d96;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #1479bd;
+    color: #1479bd;
+}
+
+.btn-outline:hover {
+    background: #eaf5ff;
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.small-title {
+    color: #1685d1;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #102c4c;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.about-text {
+    max-width: 850px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+.credly-section {
+    background: #f2f8ff;
+}
+
+.credly-card {
+    background: white;
+    border: 1px solid #d7e9fa;
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    box-shadow: 0 10px 30px rgba(20, 65, 110, .06);
+}
+
+.credly-card h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: #123b65;
+}
+
+.credly-card p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.credly-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 18px;
+    background: #e3f2ff;
+    display: grid;
+    place-items: center;
+    font-size: 38px;
+    flex-shrink: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 17px;
+}
+
+.skill-card {
+    padding: 22px;
+    background: white;
+    border: 1px solid #e3eaf2;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #1685d1;
+    box-shadow: 0 8px 22px rgba(20, 65, 110, .07);
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #123b65;
+}
+
+.skill-card p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.projects-section {
+    background: #f8fbff;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    border: 1px solid #e3eaf2;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.project-card h3 {
+    color: #123b65;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.project-label {
+    display: inline-block;
+    font-size: 11px;
+    color: #1479bd;
+    background: #e8f4ff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.certificates-section {
+    background: #ffffff;
+}
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.certificate-card {
+    background: white;
+    border: 1px solid #e2eaf2;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(20,43,74,.06);
+    transition: .25s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+}
+
+.certificate-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #f4f8fc;
+    cursor: pointer;
+}
+
+.certificate-info {
+    padding: 18px;
+}
+
+.certificate-info h3 {
+    font-size: 17px;
+    color: #142b4a;
+    margin-bottom: 5px;
+    text-transform: capitalize;
+    overflow-wrap: anywhere;
+}
+
+.certificate-info p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.certificate-info a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #1769aa;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.certificate-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-section {
+    background: #f2f8ff;
+}
+
+.contact-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #e1ebf5;
+}
+
+.contact-card p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    border-top: 1px solid #e5eaf0;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
     nav {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
+        flex-direction: column;
+        padding: 15px 0;
     }
 
-    .logo {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 24px;
-      font-weight: 700;
+    nav ul {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .logo span {
-      color: var(--cyan);
+    nav a {
+        font-size: 12px;
     }
-
-    .nav-links {
-      display: flex;
-      gap: 27px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 600;
-      transition: .25s;
-    }
-
-    .nav-links a:hover {
-      color: var(--cyan);
-    }
-
-    /* HERO */
 
     .hero {
-      min-height: 590px;
-      display: flex;
-      align-items: center;
-      padding: 85px 0;
-      background:
-        radial-gradient(ellipse at 85% 20%, rgba(0,166,199,.09), transparent 40%),
-        radial-gradient(ellipse at 10% 85%, rgba(23,105,170,.07), transparent 40%);
+        padding: 75px 0;
     }
 
-    .hero-content {
-      max-width: 780px;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--cyan);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 22px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--cyan);
-    }
-
-    .hero h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(42px, 7vw, 72px);
-      line-height: 1.12;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 span {
-      color: var(--blue);
-    }
-
-    .hero h2 {
-      font-size: clamp(18px, 2.5vw, 23px);
-      color: var(--cyan);
-      margin-bottom: 22px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 650px;
-      font-size: 16px;
-      margin-bottom: 30px;
-    }
-
-    .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 13px 22px;
-      border-radius: 9px;
-      font-size: 14px;
-      font-weight: 700;
-      transition: .25s;
-      border: 1px solid var(--border);
-    }
-
-    .btn-primary {
-      color: white;
-      background: var(--blue);
-      border-color: var(--blue);
-    }
-
-    .btn-primary:hover {
-      background: #10558f;
-      transform: translateY(-3px);
-    }
-
-    .btn-outline {
-      color: var(--blue);
-      background: white;
-      border-color: var(--blue);
-    }
-
-    .btn-outline:hover {
-      background: #edf7fc;
-      transform: translateY(-3px);
-    }
-
-    /* CREDLY */
-
-    .credly-section {
-      margin: 10px auto 30px;
+    section {
+        padding: 60px 0;
     }
 
     .credly-card {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-      padding: 30px 34px;
-      border: 1px solid #b9e6ed;
-      border-radius: 17px;
-      background: linear-gradient(110deg, #effcff, #f4f8ff);
-      box-shadow: var(--shadow);
-    }
-
-    .credly-tag {
-      color: var(--cyan);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.8px;
-    }
-
-    .credly-info h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 24px;
-      margin: 8px 0 6px;
-    }
-
-    .credly-info p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .credly-button {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 11px;
-      padding: 14px 20px;
-      border-radius: 9px;
-      background: var(--cyan);
-      color: white;
-      font-size: 14px;
-      font-weight: 800;
-      transition: .25s;
-    }
-
-    .credly-button:hover {
-      background: #008ba8;
-      transform: translateY(-3px);
-    }
-
-    /* COMMON SECTIONS */
-
-    section {
-      padding: 80px 0;
-    }
-
-    .section-heading {
-      margin-bottom: 38px;
-    }
-
-    .small-title {
-      color: var(--cyan);
-      text-transform: uppercase;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      margin-bottom: 9px;
-    }
-
-    .section-heading h2 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(30px, 4vw, 42px);
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      margin-top: 10px;
-      max-width: 620px;
-    }
-
-    /* ABOUT */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 25px;
-    }
-
-    .card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-    }
-
-    .card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 21px;
-      margin-bottom: 15px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .interest-list,
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 18px;
-    }
-
-    .interest-list span,
-    .skill-tags span {
-      padding: 7px 12px;
-      border-radius: 7px;
-      background: #eef7fc;
-      border: 1px solid #d5eaf5;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .about-highlight {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      background: linear-gradient(145deg, #f0fbff, #f6f9ff);
-    }
-
-    .about-highlight i {
-      color: var(--cyan);
-      font-size: 30px;
-      margin-bottom: 18px;
-    }
-
-    /* SKILLS */
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .skill-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 25px;
-      box-shadow: var(--shadow);
-      transition: .25s;
-    }
-
-    .skill-card:hover,
-    .project-card:hover,
-    .certificate-card:hover {
-      transform: translateY(-5px);
-      border-color: #8edbe5;
-    }
-
-    .skill-icon {
-      width: 48px;
-      height: 48px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      color: var(--cyan);
-      background: #eafaff;
-      font-size: 21px;
-      margin-bottom: 18px;
-    }
-
-    .skill-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 19px;
-      margin-bottom: 15px;
-    }
-
-    /* PROJECTS */
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-    }
-
-    .project-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-      transition: .25s;
-    }
-
-    .project-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 22px;
-    }
-
-    .project-top i {
-      font-size: 27px;
-      color: var(--cyan);
-    }
-
-    .project-label {
-      color: var(--cyan);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .project-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 21px;
-      margin-bottom: 12px;
-    }
-
-    .project-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    /* CERTIFICATES */
-
-    #certificates {
-      background: #f5f9fc;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .certificates-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
-    .certificate-card {
-      overflow: hidden;
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: var(--shadow);
-      transition: .25s;
-    }
-
-    .certificate-image {
-      height: 220px;
-      background: #edf3f8;
-      overflow: hidden;
-      cursor: pointer;
-    }
-
-    .certificate-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      transition: .35s;
-    }
-
-    .certificate-card:hover .certificate-image img {
-      transform: scale(1.04);
-    }
-
-    .certificate-info {
-      padding: 20px;
-    }
-
-    .certificate-info h3 {
-      font-size: 16px;
-      line-height: 1.5;
-      margin-bottom: 7px;
-    }
-
-    .certificate-info p {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .view-certificate {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--blue);
-      font-size: 13px;
-      font-weight: 700;
-      margin-top: 16px;
-      cursor: pointer;
-      background: none;
-      border: none;
-    }
-
-    .view-certificate:hover {
-      color: var(--cyan);
-    }
-
-    /* CONTACT */
-
-    .contact-card {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 25px;
-      background: linear-gradient(110deg, #f0fbff, #f4f8ff);
-      border: 1px solid #d7eaf2;
-      border-radius: 17px;
-      padding: 35px;
-    }
-
-    .contact-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 25px;
-      margin-bottom: 8px;
-    }
-
-    .contact-card p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .contact-links {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .contact-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 12px 16px;
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      transition: .2s;
-    }
-
-    .contact-links a:hover {
-      color: var(--cyan);
-      border-color: var(--cyan);
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      text-align: center;
-      color: var(--muted);
-      font-size: 13px;
-      background: white;
-    }
-
-    /* IMAGE PREVIEW */
-
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 1000;
-      padding: 25px;
-      background: rgba(10,25,45,.88);
-      align-items: center;
-      justify-content: center;
-    }
-
-    .modal.active {
-      display: flex;
-    }
-
-    .modal-content {
-      position: relative;
-      max-width: 1000px;
-      width: 100%;
-    }
-
-    .modal-content img {
-      display: block;
-      max-width: 100%;
-      max-height: 82vh;
-      margin: auto;
-      border-radius: 8px;
-      background: white;
-    }
-
-    .modal-close {
-      position: absolute;
-      right: 0;
-      top: -42px;
-      border: none;
-      background: none;
-      color: white;
-      font-size: 30px;
-      cursor: pointer;
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 800px) {
-      .about-grid,
-      .skills-grid,
-      .certificates-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .nav-links {
-        gap: 14px;
-      }
-
-      .nav-links a {
-        font-size: 12px;
-      }
-
-      .contact-card {
-        align-items: flex-start;
         flex-direction: column;
-      }
-    }
-
-    @media (max-width: 560px) {
-      nav {
         align-items: flex-start;
-        flex-direction: column;
-        padding: 15px 0;
-      }
-
-      .nav-links {
-        width: 100%;
-        flex-wrap: wrap;
-        gap: 12px 18px;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 70px 0;
-      }
-
-      .credly-card {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 24px;
-      }
-
-      .about-grid,
-      .skills-grid,
-      .projects-grid,
-      .certificates-grid {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 60px 0;
-      }
-
-      .contact-card {
         padding: 25px;
-      }
     }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
-  <header>
+<header>
     <div class="container">
-      <nav>
-        <a href="#home" class="logo">Priyanshu<span>.</span></a>
+        <nav>
+            <div class="logo">Priyanshu<span>.</span></div>
 
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#certificates">Certificates</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-  </header>
+</header>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
+<!-- HERO -->
+
+<section class="hero" id="home">
     <div class="container">
-      <div class="hero-content">
-        <div class="eyebrow">Cybersecurity Portfolio</div>
+        <div class="hero-content">
 
-        <h1>Welcome To My <span>Portfolio</span></h1>
+            <div class="tag">WELCOME TO MY PORTFOLIO</div>
 
-        <h2>Priyanshu Sarangi</h2>
+            <h1>
+                Hi, I'm <span>Priyanshu Sarangi</span>
+            </h1>
 
-        <p>
-          Cybersecurity Enthusiast | Network Security | VAPT
-          <br><br>
-          Passionate about cybersecurity, network security and learning
-          how to identify and understand security vulnerabilities.
-          Exploring security tools and technologies to continuously
-          improve my technical knowledge.
-        </p>
+            <p>
+                Aspiring Cybersecurity Professional passionate about
+                cybersecurity, network security, ethical hacking,
+                and learning how to build a safer digital world.
+            </p>
 
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-code"></i>
-            Explore Projects
-          </a>
+            <div class="buttons">
+                <a href="#certificates" class="btn btn-primary">
+                    My Certificates
+                </a>
 
-          <a href="#certificates" class="btn btn-outline">
-            <i class="fa-solid fa-award"></i>
-            View Certificates
-          </a>
+                <a href="#about" class="btn btn-outline">
+                    Explore Portfolio
+                </a>
+            </div>
+
         </div>
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- CREDLY -->
-  <div class="container credly-section">
-    <div class="credly-card">
-      <div class="credly-info">
-        <span class="credly-tag">MY DIGITAL CREDENTIALS</span>
-        <h3>Explore My Credly Badges</h3>
-        <p>View my verified badges, achievements and professional credentials.</p>
-      </div>
+<!-- ABOUT -->
 
-      <a
-        class="credly-button"
-        href="https://www.credly.com/users/priyanshu-sarangi/badges/credly"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <i class="fa-solid fa-certificate"></i>
-        Visit My Credly
-        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-      </a>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about">
+<section id="about">
     <div class="container">
-      <div class="section-heading">
-        <div class="small-title">Get To Know Me</div>
-        <h2>About Me</h2>
-        <p>A little introduction about my interests and learning journey.</p>
-      </div>
 
-      <div class="about-grid">
-        <div class="card">
-          <h3>Who Am I?</h3>
-          <p>
-            I am Priyanshu Sarangi, a cybersecurity enthusiast interested
-            in network security, vulnerability assessment and penetration
-            testing concepts. I enjoy exploring cybersecurity tools,
-            understanding how systems work and developing my technical
-            knowledge through continuous learning and practice.
-          </p>
-
-          <div class="interest-list">
-            <span>Cybersecurity</span>
-            <span>Network Security</span>
-            <span>VAPT</span>
-            <span>Web Security</span>
-            <span>Technology</span>
-          </div>
+        <div class="section-heading">
+            <div class="small-title">INTRODUCTION</div>
+            <h2>About Me</h2>
         </div>
 
-        <div class="card about-highlight">
-          <i class="fa-solid fa-shield-halved"></i>
-          <h3>My Focus</h3>
-          <p>
-            Learning security fundamentals, exploring practical tools,
-            understanding vulnerabilities and building a strong
-            foundation in cybersecurity.
-          </p>
+        <div class="about-text">
+            <p>
+                Hello! I'm Priyanshu Sarangi, an aspiring cybersecurity
+                enthusiast interested in protecting digital systems
+                and understanding how networks and security technologies work.
+            </p>
+
+            <p>
+                I am continuously learning about cybersecurity,
+                ethical hacking, network security, and security tools.
+                I enjoy exploring new technologies and improving
+                my technical knowledge through practice.
+            </p>
+
+            <p>
+                My goal is to develop strong cybersecurity skills
+                and grow into a professional in the cybersecurity field.
+            </p>
         </div>
-      </div>
+
     </div>
-  </section>
+</section>
 
-  <!-- SKILLS -->
-  <section id="skills">
+<!-- CREDLY -->
+
+<section class="credly-section">
     <div class="container">
-      <div class="section-heading">
-        <div class="small-title">What I Work With</div>
-        <h2>Technical Skills</h2>
-        <p>Cybersecurity tools and networking concepts I am learning and exploring.</p>
-      </div>
 
-      <div class="skills-grid">
-
-        <div class="skill-card">
-          <div class="skill-icon">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <h3>Security & VAPT</h3>
-          <div class="skill-tags">
-            <span>Nmap</span>
-            <span>Burp Suite</span>
-            <span>Wireshark</span>
-            <span>OWASP Top 10</span>
-          </div>
+        <div class="section-heading">
+            <div class="small-title">VERIFIED ACHIEVEMENTS</div>
+            <h2>My Credly Profile</h2>
+            <p>Explore my digital badges and verified achievements.</p>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-icon">
-            <i class="fa-solid fa-network-wired"></i>
-          </div>
-          <h3>Systems & Networking</h3>
-          <div class="skill-tags">
-            <span>Kali Linux</span>
-            <span>TCP/IP</span>
-            <span>DNS</span>
-            <span>Bash</span>
-            <span>Windows CMD</span>
-          </div>
-        </div>
+        <div class="credly-card">
 
-      </div>
+            <div>
+                <h3>Credly Digital Badges</h3>
+
+                <p>
+                    Check out my cybersecurity learning achievements
+                    and digital credentials.
+                </p>
+
+                <a
+                    href="https://www.credly.com/users/priyanshu-sarangi/badges/credly"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    View My Credly Profile ↗
+                </a>
+            </div>
+
+            <div class="credly-icon">🏅</div>
+
+        </div>
     </div>
-  </section>
+</section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
+<!-- SKILLS -->
+
+<section id="skills">
     <div class="container">
-      <div class="section-heading">
-        <div class="small-title">My Learning Journey</div>
-        <h2>Projects & Practice Areas</h2>
-        <p>Cybersecurity areas I am exploring to develop practical knowledge.</p>
-      </div>
 
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fa-solid fa-network-wired"></i>
-            <span class="project-label">NETWORK SECURITY</span>
-          </div>
-
-          <h3>Network Security & VAPT</h3>
-          <p>
-            Exploring network security fundamentals, vulnerability
-            assessment concepts and tools such as Nmap and Wireshark
-            in authorized learning environments.
-          </p>
-
-          <div class="skill-tags">
-            <span>Nmap</span>
-            <span>Wireshark</span>
-            <span>Networking</span>
-          </div>
+        <div class="section-heading">
+            <div class="small-title">TECHNICAL KNOWLEDGE</div>
+            <h2>Cybersecurity Skills</h2>
+            <p>Tools and technologies I am learning and exploring.</p>
         </div>
 
-        <div class="project-card">
-          <div class="project-top">
-            <i class="fa-solid fa-globe"></i>
-            <span class="project-label">WEB SECURITY</span>
-          </div>
+        <div class="skills-grid">
 
-          <h3>Web Application Security</h3>
-          <p>
-            Learning web application security concepts, understanding
-            common vulnerabilities and exploring the OWASP Top 10
-            and Burp Suite in safe practice environments.
-          </p>
+            <div class="skill-card">
+                <h3>Nmap</h3>
+                <p>Network scanning fundamentals</p>
+            </div>
 
-          <div class="skill-tags">
-            <span>OWASP Top 10</span>
-            <span>Burp Suite</span>
-            <span>Web Security</span>
-          </div>
+            <div class="skill-card">
+                <h3>Wireshark</h3>
+                <p>Network traffic analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Burp Suite</h3>
+                <p>Web security testing fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Kali Linux</h3>
+                <p>Cybersecurity learning environment</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>OWASP Top 10</h3>
+                <p>Web application security concepts</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>TCP/IP</h3>
+                <p>Networking fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>DNS</h3>
+                <p>Domain name system concepts</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Bash</h3>
+                <p>Command-line fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Windows CMD</h3>
+                <p>Windows command-line basics</p>
+            </div>
+
         </div>
-
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- CERTIFICATES -->
-  <section id="certificates">
+<!-- PROJECTS / LEARNING -->
+
+<section class="projects-section">
     <div class="container">
-      <div class="section-heading">
-        <div class="small-title">Achievements & Learning</div>
-        <h2>My Certificates</h2>
-        <p>My certifications and learning achievements.</p>
-      </div>
 
-      <div class="certificates-grid">
-
-        <!-- 1. CISCO CYBERSECURITY CERTIFICATE -->
-        <div class="certificate-card">
-          <div class="certificate-image"
-               onclick="openCertificate('cert1.jpg')">
-            <img
-              src="cert1.jpg"
-              alt="Cisco Networking Academy Introduction to Cybersecurity Certificate"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="certificate-info">
-            <h3>Introduction to Cybersecurity</h3>
-            <p>Cisco Networking Academy</p>
-
-            <button class="view-certificate"
-                    onclick="openCertificate('cert1.jpg')">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
+        <div class="section-heading">
+            <div class="small-title">PRACTICE & EXPLORATION</div>
+            <h2>Learning Areas</h2>
+            <p>Topics I am exploring to improve my cybersecurity knowledge.</p>
         </div>
 
-        <!-- 2. LINKEDIN LEARNING CERTIFICATE -->
-        <div class="certificate-card">
-          <div class="certificate-image"
-               onclick="openCertificate('cert2.jpg')">
-            <img
-              src="cert2.jpg"
-              alt="Generative AI From Prompts to Partnership Certificate"
-              loading="lazy"
-            >
-          </div>
+        <div class="projects-grid">
 
-          <div class="certificate-info">
-            <h3>Generative AI: From Prompts to Partnership</h3>
-            <p>LinkedIn Learning</p>
+            <div class="project-card">
+                <span class="project-label">LEARNING AREA</span>
+                <h3>Network Security</h3>
+                <p>
+                    Learning networking concepts, network protocols,
+                    traffic analysis, and network security fundamentals.
+                </p>
+            </div>
 
-            <button class="view-certificate"
-                    onclick="openCertificate('cert2.jpg')">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
+            <div class="project-card">
+                <span class="project-label">LEARNING AREA</span>
+                <h3>Web Application Security</h3>
+                <p>
+                    Exploring web security concepts and understanding
+                    common vulnerabilities through safe practice.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <span class="project-label">LEARNING AREA</span>
+                <h3>Ethical Hacking</h3>
+                <p>
+                    Developing knowledge of ethical hacking concepts,
+                    security tools, and responsible testing.
+                </p>
+            </div>
+
         </div>
-
-        <!-- 3. AWS CERTIFICATE -->
-        <div class="certificate-card">
-          <div class="certificate-image"
-               onclick="openCertificate('cert3.jpg')">
-            <img
-              src="cert3.jpg"
-              alt="Fundamentals of Prompt Engineering with Claude Certificate"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="certificate-info">
-            <h3>Fundamentals of Prompt Engineering with Claude</h3>
-            <p>AWS Training & Certification</p>
-
-            <button class="view-certificate"
-                    onclick="openCertificate('cert3.jpg')">
-              <i class="fa-solid fa-eye"></i>
-              View Certificate
-            </button>
-          </div>
-        </div>
-
-      </div>
     </div>
-  </section>
+</section>
 
-  <!-- CONTACT -->
-  <section id="contact">
+<!-- CERTIFICATES -->
+
+<section class="certificates-section" id="certificates">
     <div class="container">
-      <div class="section-heading">
-        <div class="small-title">Get In Touch</div>
-        <h2>Contact Me</h2>
-        <p>Feel free to connect with me through GitHub or email.</p>
-      </div>
 
-      <div class="contact-card">
-        <div>
-          <h3>Let's Connect</h3>
-          <p>Open to learning, collaboration and meaningful opportunities.</p>
+        <div class="section-heading">
+            <div class="small-title">MY ACHIEVEMENTS</div>
+            <h2>My Certificates</h2>
+            <p>
+                Certificates automatically loaded from my GitHub repository.
+            </p>
         </div>
 
-        <div class="contact-links">
-          <a
-            href="https://github.com/YOUR_GITHUB_USERNAME"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-github"></i>
-            GitHub
-          </a>
-
-          <a href="mailto:YOUR_EMAIL@example.com">
-            <i class="fa-solid fa-envelope"></i>
-            Email
-          </a>
+        <div class="certificates-grid" id="certificatesGrid">
+            <p>Loading certificates from GitHub...</p>
         </div>
-      </div>
+
     </div>
-  </section>
+</section>
 
-  <!-- FOOTER -->
-  <footer>
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
     <div class="container">
-      <p>© 2026 Priyanshu Sarangi. All Rights Reserved.</p>
-      <p>Built with passion for Cybersecurity.</p>
+
+        <div class="section-heading">
+            <div class="small-title">GET IN TOUCH</div>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-card">
+            <p>
+                Interested in cybersecurity, technology, or connecting
+                for learning opportunities? You can find me on GitHub.
+            </p>
+
+            <a
+                href="https://github.com/Priyांसhu-Sarangi"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit My GitHub
+            </a>
+        </div>
+
     </div>
-  </footer>
+</section>
 
-  <!-- CERTIFICATE PREVIEW MODAL -->
-  <div
-    class="modal"
-    id="certificateModal"
-    onclick="closeCertificate(event)"
-  >
-    <div class="modal-content">
-      <button
-        class="modal-close"
-        onclick="closeCertificate()"
-        aria-label="Close certificate"
-      >
-        &times;
-      </button>
+<footer>
+    © <span id="year"></span> Priyanshu Sarangi. All Rights Reserved.
+</footer>
 
-      <img id="modalImage" src="" alt="Certificate Preview">
-    </div>
-  </div>
+<script>
+/* ==================================
+   GITHUB CERTIFICATE CONFIGURATION
+================================== */
 
-  <script>
-    function openCertificate(imagePath) {
-      const modal = document.getElementById("certificateModal");
-      const modalImage = document.getElementById("modalImage");
+const GITHUB_USERNAME = "Priyanshu-Sarangi";
+const REPOSITORY_NAME = "portfolio";
+const BRANCH_NAME = "main";
+const CERTIFICATE_FOLDER = "certificates";
 
-      modalImage.src = imagePath;
-      modal.classList.add("active");
-      document.body.style.overflow = "hidden";
+/* ==================================
+   LOAD CERTIFICATES AUTOMATICALLY
+================================== */
+
+async function loadCertificates() {
+
+    const grid = document.getElementById("certificatesGrid");
+
+    const apiURL =
+        `https://api.github.com/repos/${GITHUB_USERNAME}/${REPOSITORY_NAME}/contents/${CERTIFICATE_FOLDER}?ref=${BRANCH_NAME}`;
+
+    try {
+
+        const response = await fetch(apiURL);
+
+        if (!response.ok) {
+            throw new Error("GitHub folder could not be loaded.");
+        }
+
+        const files = await response.json();
+
+        const images = files.filter(file =>
+            file.type === "file" &&
+            /\.(jpg|jpeg|png|webp)$/i.test(file.name)
+        );
+
+        images.sort((a, b) =>
+            a.name.localeCompare(
+                b.name,
+                undefined,
+                { numeric: true }
+            )
+        );
+
+        grid.innerHTML = "";
+
+        if (images.length === 0) {
+            grid.innerHTML =
+                "<p>No certificates uploaded yet.</p>";
+            return;
+        }
+
+        images.forEach(file => {
+
+            const card = document.createElement("div");
+            card.className = "certificate-card";
+
+            const image = document.createElement("img");
+            image.src = file.download_url;
+            image.alt = file.name;
+            image.loading = "lazy";
+
+            const info = document.createElement("div");
+            info.className = "certificate-info";
+
+            const title = document.createElement("h3");
+
+            title.textContent = file.name
+                .replace(/\.(jpg|jpeg|png|webp)$/i, "")
+                .replace(/[-_]/g, " ");
+
+            const description = document.createElement("p");
+            description.textContent = "Certificate";
+
+            const link = document.createElement("a");
+            link.href = file.html_url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "View on GitHub ↗";
+
+            info.appendChild(title);
+            info.appendChild(description);
+            info.appendChild(link);
+
+            card.appendChild(image);
+            card.appendChild(info);
+
+            grid.appendChild(card);
+
+        });
+
+    } catch (error) {
+
+        console.error(error);
+
+        grid.innerHTML =
+            "<p>Unable to load certificates. Please check the GitHub repository name and certificates folder.</p>";
+
     }
+}
 
-    function closeCertificate(event) {
-      if (
-        !event ||
-        event.target.id === "certificateModal" ||
-        event.target.classList.contains("modal-close")
-      ) {
-        document.getElementById("certificateModal").classList.remove("active");
-        document.getElementById("modalImage").src = "";
-        document.body.style.overflow = "";
-      }
-    }
+/* ==================================
+   FOOTER YEAR
+================================== */
 
-    document.addEventListener("keydown", function(event) {
-      if (event.key === "Escape") {
-        closeCertificate();
-      }
-    });
-  </script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+/* LOAD */
+
+loadCertificates();
+
+</script>
 
 </body>
 </html>
