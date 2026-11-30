@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#ffffff">
   <title>Priyanshu Sarangi | Cybersecurity Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,14 +14,15 @@
 
   <style>
     :root {
-      --bg: #080e1b;
-      --surface: #101a2c;
-      --surface2: #142139;
-      --text: #edf4ff;
-      --muted: #9aabc4;
-      --blue: #4f9cff;
-      --cyan: #35d6d0;
-      --border: rgba(148, 174, 211, .15);
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface2: #f4f8fc;
+      --text: #142b4a;
+      --muted: #64748b;
+      --blue: #1769aa;
+      --cyan: #00a6c7;
+      --border: #e2eaf2;
+      --shadow: 0 8px 28px rgba(25, 55, 90, .07);
     }
 
     * {
@@ -54,8 +55,8 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(8, 14, 27, .92);
-      backdrop-filter: blur(16px);
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(15px);
       border-bottom: 1px solid var(--border);
     }
 
@@ -69,8 +70,9 @@
 
     .logo {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 23px;
+      font-size: 24px;
       font-weight: 700;
+      color: var(--text);
     }
 
     .logo span {
@@ -86,6 +88,7 @@
     .nav-links a {
       color: var(--muted);
       font-size: 14px;
+      font-weight: 600;
       transition: .25s;
     }
 
@@ -96,13 +99,13 @@
     /* HERO */
 
     .hero {
-      min-height: 650px;
+      min-height: 610px;
       display: flex;
       align-items: center;
       padding: 85px 0 65px;
       background:
-        radial-gradient(ellipse at 80% 20%, rgba(35, 110, 190, .17), transparent 42%),
-        radial-gradient(ellipse at 10% 80%, rgba(30, 190, 180, .08), transparent 40%);
+        radial-gradient(ellipse at 85% 20%, rgba(0,166,199,.09), transparent 40%),
+        radial-gradient(ellipse at 10% 85%, rgba(23,105,170,.07), transparent 40%);
     }
 
     .hero-content {
@@ -115,7 +118,7 @@
       gap: 10px;
       color: var(--cyan);
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 2px;
       text-transform: uppercase;
       margin-bottom: 22px;
@@ -133,6 +136,7 @@
       font-size: clamp(42px, 7vw, 72px);
       line-height: 1.12;
       margin-bottom: 18px;
+      color: var(--text);
     }
 
     .hero h1 span {
@@ -140,9 +144,9 @@
     }
 
     .hero h2 {
-      font-size: clamp(17px, 2.5vw, 23px);
+      font-size: clamp(18px, 2.5vw, 23px);
       color: var(--cyan);
-      font-weight: 600;
+      font-weight: 700;
       margin-bottom: 22px;
     }
 
@@ -173,28 +177,29 @@
     }
 
     .btn-primary {
-      color: #06111e;
-      background: var(--cyan);
-      border-color: var(--cyan);
+      color: white;
+      background: var(--blue);
+      border-color: var(--blue);
     }
 
     .btn-primary:hover {
+      background: #10558f;
       transform: translateY(-3px);
-      box-shadow: 0 10px 28px rgba(53, 214, 208, .2);
+      box-shadow: var(--shadow);
     }
 
     .btn-outline {
-      color: var(--text);
-      background: transparent;
+      color: var(--blue);
+      background: white;
+      border-color: var(--blue);
     }
 
     .btn-outline:hover {
-      border-color: var(--blue);
-      color: var(--blue);
+      background: #edf7fc;
       transform: translateY(-3px);
     }
 
-    /* CREDLY FEATURE */
+    /* CREDLY */
 
     .credly-section {
       margin-top: 10px;
@@ -202,33 +207,15 @@
     }
 
     .credly-card {
-      position: relative;
-      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 25px;
       padding: 30px 34px;
-      border: 1px solid rgba(53, 214, 208, .38);
-      border-radius: 18px;
-      background: linear-gradient(110deg, #10283a, #11213a 65%, #172c49);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
-    }
-
-    .credly-card::after {
-      content: "";
-      position: absolute;
-      width: 220px;
-      height: 220px;
-      right: -65px;
-      top: -100px;
-      border-radius: 50%;
-      background: rgba(53, 214, 208, .09);
-    }
-
-    .credly-info {
-      position: relative;
-      z-index: 1;
+      border: 1px solid #b9e6ed;
+      border-radius: 17px;
+      background: linear-gradient(110deg, #effcff, #f4f8ff);
+      box-shadow: var(--shadow);
     }
 
     .credly-tag {
@@ -252,24 +239,22 @@
     }
 
     .credly-button {
-      position: relative;
-      z-index: 1;
       flex-shrink: 0;
       display: inline-flex;
       align-items: center;
       gap: 11px;
       padding: 14px 20px;
-      border-radius: 10px;
+      border-radius: 9px;
       background: var(--cyan);
-      color: #06111e;
+      color: white;
       font-size: 14px;
       font-weight: 800;
       transition: .25s;
     }
 
     .credly-button:hover {
+      background: #008ba8;
       transform: translateY(-3px);
-      box-shadow: 0 8px 25px rgba(53, 214, 208, .2);
     }
 
     /* GENERAL SECTIONS */
@@ -315,6 +300,7 @@
       border: 1px solid var(--border);
       border-radius: 15px;
       padding: 28px;
+      box-shadow: var(--shadow);
     }
 
     .card h3 {
@@ -339,17 +325,18 @@
     .skill-tags span {
       padding: 7px 12px;
       border-radius: 7px;
-      background: rgba(79, 156, 255, .1);
-      border: 1px solid rgba(79, 156, 255, .18);
-      color: #b9d7ff;
+      background: #eef7fc;
+      border: 1px solid #d5eaf5;
+      color: #1769aa;
       font-size: 12px;
+      font-weight: 600;
     }
 
     .about-highlight {
       display: flex;
       flex-direction: column;
       justify-content: center;
-      background: linear-gradient(145deg, #142943, #101a2c);
+      background: linear-gradient(145deg, #f0fbff, #f6f9ff);
     }
 
     .about-highlight i {
@@ -362,7 +349,7 @@
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
 
@@ -371,6 +358,7 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 25px;
+      box-shadow: var(--shadow);
       transition: .25s;
     }
 
@@ -378,7 +366,7 @@
     .project-card:hover,
     .certificate-card:hover {
       transform: translateY(-5px);
-      border-color: rgba(53, 214, 208, .45);
+      border-color: #8edbe5;
     }
 
     .skill-icon {
@@ -388,7 +376,7 @@
       place-items: center;
       border-radius: 12px;
       color: var(--cyan);
-      background: rgba(53, 214, 208, .1);
+      background: #eafaff;
       font-size: 21px;
       margin-bottom: 18px;
     }
@@ -418,6 +406,7 @@
       border: 1px solid var(--border);
       border-radius: 15px;
       padding: 28px;
+      box-shadow: var(--shadow);
       transition: .25s;
     }
 
@@ -436,7 +425,7 @@
     .project-label {
       color: var(--cyan);
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 1px;
     }
 
@@ -452,10 +441,10 @@
       margin-bottom: 18px;
     }
 
-    /* CERTIFICATES - SEPARATE SECTION */
+    /* CERTIFICATES */
 
     #certificates {
-      background: #0b1424;
+      background: #f5f9fc;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
@@ -468,15 +457,16 @@
 
     .certificate-card {
       overflow: hidden;
-      background: var(--surface);
+      background: white;
       border: 1px solid var(--border);
       border-radius: 14px;
+      box-shadow: var(--shadow);
       transition: .25s;
     }
 
     .certificate-image {
       height: 205px;
-      background: #17243a;
+      background: #edf3f8;
       overflow: hidden;
       cursor: pointer;
     }
@@ -484,12 +474,12 @@
     .certificate-image img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       transition: .35s;
     }
 
     .certificate-card:hover .certificate-image img {
-      transform: scale(1.05);
+      transform: scale(1.04);
     }
 
     .certificate-info {
@@ -498,6 +488,7 @@
 
     .certificate-info h3 {
       font-size: 16px;
+      line-height: 1.5;
       margin-bottom: 7px;
     }
 
@@ -510,13 +501,17 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      color: var(--cyan);
+      color: var(--blue);
       font-size: 13px;
       font-weight: 700;
       margin-top: 16px;
       cursor: pointer;
       background: none;
       border: none;
+    }
+
+    .view-certificate:hover {
+      color: var(--cyan);
     }
 
     /* CONTACT */
@@ -526,8 +521,8 @@
       justify-content: space-between;
       align-items: center;
       gap: 25px;
-      background: linear-gradient(110deg, #122b42, #111d32);
-      border: 1px solid rgba(53, 214, 208, .2);
+      background: linear-gradient(110deg, #f0fbff, #f4f8ff);
+      border: 1px solid #d7eaf2;
       border-radius: 17px;
       padding: 35px;
     }
@@ -554,10 +549,11 @@
       align-items: center;
       gap: 9px;
       padding: 12px 16px;
-      background: rgba(255, 255, 255, .06);
+      background: white;
       border: 1px solid var(--border);
       border-radius: 8px;
       font-size: 13px;
+      font-weight: 600;
       transition: .2s;
     }
 
@@ -572,6 +568,7 @@
       text-align: center;
       color: var(--muted);
       font-size: 13px;
+      background: white;
     }
 
     /* CERTIFICATE MODAL */
@@ -582,7 +579,7 @@
       inset: 0;
       z-index: 1000;
       padding: 25px;
-      background: rgba(0, 0, 0, .9);
+      background: rgba(10, 25, 45, .88);
       align-items: center;
       justify-content: center;
     }
@@ -593,7 +590,7 @@
 
     .modal-content {
       position: relative;
-      max-width: 900px;
+      max-width: 1000px;
       width: 100%;
     }
 
@@ -603,6 +600,7 @@
       max-height: 82vh;
       margin: auto;
       border-radius: 8px;
+      background: white;
     }
 
     .modal-close {
@@ -716,8 +714,8 @@
           <br><br>
           Passionate about cybersecurity, network security and learning
           how to identify and understand security vulnerabilities.
-          Exploring tools, technologies and practical concepts to
-          continuously improve my technical skills.
+          Exploring security tools and technologies to continuously
+          improve my technical knowledge.
         </p>
 
         <div class="hero-buttons">
@@ -733,7 +731,7 @@
     </div>
   </section>
 
-  <!-- CREDLY - PROMINENT AT TOP -->
+  <!-- CREDLY -->
   <div class="container credly-section">
     <div class="credly-card">
       <div class="credly-info">
@@ -803,7 +801,7 @@
       <div class="section-heading">
         <div class="small-title">What I Work With</div>
         <h2>Technical Skills</h2>
-        <p>Technologies and tools I am learning and exploring.</p>
+        <p>Cybersecurity tools and networking concepts I am learning and exploring.</p>
       </div>
 
       <div class="skills-grid">
@@ -835,20 +833,6 @@
           </div>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-icon">
-            <i class="fa-solid fa-laptop-code"></i>
-          </div>
-          <h3>Programming & AI</h3>
-          <div class="skill-tags">
-            <span>Python</span>
-            <span>HTML</span>
-            <span>JavaScript</span>
-            <span>Prompt Engineering</span>
-            <span>Data Analysis</span>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -859,9 +843,7 @@
       <div class="section-heading">
         <div class="small-title">My Learning Journey</div>
         <h2>Projects & Practice Areas</h2>
-        <p>
-          Areas I am exploring to develop practical cybersecurity knowledge.
-        </p>
+        <p>Cybersecurity areas I am exploring to develop practical knowledge.</p>
       </div>
 
       <div class="projects-grid">
@@ -910,16 +892,13 @@
     </div>
   </section>
 
-  <!-- CERTIFICATES - ALL CERTIFICATES IN ONE PLACE -->
+  <!-- CERTIFICATES -->
   <section id="certificates">
     <div class="container">
       <div class="section-heading">
         <div class="small-title">Achievements & Learning</div>
         <h2>My Certificates</h2>
-        <p>
-          Certificates and learning achievements from my professional
-          development journey.
-        </p>
+        <p>Certifications and learning achievements from my journey.</p>
       </div>
 
       <div class="certificates-grid">
@@ -927,12 +906,14 @@
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert1.jpg')">
-            <img src="cert1.jpg" alt="LinkedIn Learning Generative AI Certificate">
+            <img src="cert1.jpg"
+                 alt="Generative AI Certificate">
           </div>
 
           <div class="certificate-info">
-            <h3>Generative AI</h3>
+            <h3>Generative AI: From Prompts to Partnership</h3>
             <p>LinkedIn Learning</p>
+
             <button class="view-certificate"
                     onclick="openCertificate('cert1.jpg')">
               <i class="fa-solid fa-eye"></i>
@@ -944,12 +925,14 @@
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert2.jpg')">
-            <img src="cert2.jpg" alt="Deloitte Data Analytics Job Simulation Certificate">
+            <img src="cert2.jpg"
+                 alt="Deloitte Data Analytics Job Simulation Certificate">
           </div>
 
           <div class="certificate-info">
             <h3>Data Analytics Job Simulation</h3>
-            <p>Deloitte - Forage</p>
+            <p>Deloitte Australia · Forage</p>
+
             <button class="view-certificate"
                     onclick="openCertificate('cert2.jpg')">
               <i class="fa-solid fa-eye"></i>
@@ -961,12 +944,14 @@
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert3.jpg')">
-            <img src="cert3.jpg" alt="Cybersecurity and IT Fundamentals Certificate">
+            <img src="cert3.jpg"
+                 alt="Cisco Networking Academy Introduction to Cybersecurity Certificate">
           </div>
 
           <div class="certificate-info">
-            <h3>Cybersecurity & IT Fundamentals</h3>
-            <p>Professional Learning Certificate</p>
+            <h3>Introduction to Cybersecurity</h3>
+            <p>Cisco Networking Academy</p>
+
             <button class="view-certificate"
                     onclick="openCertificate('cert3.jpg')">
               <i class="fa-solid fa-eye"></i>
@@ -979,7 +964,7 @@
     </div>
   </section>
 
-  <!-- CONTACT - NO LINKEDIN -->
+  <!-- CONTACT -->
   <section id="contact">
     <div class="container">
       <div class="section-heading">
@@ -995,7 +980,9 @@
         </div>
 
         <div class="contact-links">
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com"
+             target="_blank"
+             rel="noopener noreferrer">
             <i class="fa-brands fa-github"></i> GitHub
           </a>
 
@@ -1015,7 +1002,7 @@
     </div>
   </footer>
 
-  <!-- CERTIFICATE IMAGE MODAL -->
+  <!-- CERTIFICATE PREVIEW -->
   <div class="modal" id="certificateModal"
        onclick="closeCertificate(event)">
     <div class="modal-content">
