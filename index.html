@@ -15,15 +15,14 @@
 
   <style>
     :root {
-      --bg: #ffffff;
-      --surface: #ffffff;
-      --soft: #f4f8fc;
-      --text: #142b4a;
-      --muted: #64748b;
+      --white: #ffffff;
+      --light: #f4f8fc;
+      --navy: #142b4a;
       --blue: #1769aa;
       --cyan: #00a6c7;
+      --muted: #64748b;
       --border: #e2eaf2;
-      --shadow: 0 8px 28px rgba(25, 55, 90, .07);
+      --shadow: 0 8px 28px rgba(25,55,90,.07);
     }
 
     * {
@@ -34,8 +33,8 @@
     }
 
     body {
-      background: var(--bg);
-      color: var(--text);
+      background: var(--white);
+      color: var(--navy);
       font-family: 'Inter', sans-serif;
       line-height: 1.7;
     }
@@ -50,13 +49,13 @@
       margin: auto;
     }
 
-    /* NAVIGATION */
+    /* NAVBAR */
 
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255,255,255,.95);
+      background: rgba(255,255,255,.96);
       backdrop-filter: blur(15px);
       border-bottom: 1px solid var(--border);
     }
@@ -73,7 +72,6 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: 24px;
       font-weight: 700;
-      color: var(--text);
     }
 
     .logo span {
@@ -82,7 +80,7 @@
 
     .nav-links {
       display: flex;
-      gap: 28px;
+      gap: 27px;
       list-style: none;
     }
 
@@ -100,10 +98,10 @@
     /* HERO */
 
     .hero {
-      min-height: 610px;
+      min-height: 590px;
       display: flex;
       align-items: center;
-      padding: 85px 0 65px;
+      padding: 85px 0;
       background:
         radial-gradient(ellipse at 85% 20%, rgba(0,166,199,.09), transparent 40%),
         radial-gradient(ellipse at 10% 85%, rgba(23,105,170,.07), transparent 40%);
@@ -137,7 +135,6 @@
       font-size: clamp(42px, 7vw, 72px);
       line-height: 1.12;
       margin-bottom: 18px;
-      color: var(--text);
     }
 
     .hero h1 span {
@@ -147,7 +144,6 @@
     .hero h2 {
       font-size: clamp(18px, 2.5vw, 23px);
       color: var(--cyan);
-      font-weight: 700;
       margin-bottom: 22px;
     }
 
@@ -186,7 +182,6 @@
     .btn-primary:hover {
       background: #10558f;
       transform: translateY(-3px);
-      box-shadow: var(--shadow);
     }
 
     .btn-outline {
@@ -200,11 +195,10 @@
       transform: translateY(-3px);
     }
 
-    /* CREDLY FEATURE */
+    /* CREDLY */
 
     .credly-section {
-      margin-top: 10px;
-      margin-bottom: 30px;
+      margin: 10px auto 30px;
     }
 
     .credly-card {
@@ -220,18 +214,16 @@
     }
 
     .credly-tag {
-      display: inline-block;
       color: var(--cyan);
       font-size: 11px;
       font-weight: 800;
       letter-spacing: 1.8px;
-      margin-bottom: 8px;
     }
 
     .credly-info h3 {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 24px;
-      margin-bottom: 6px;
+      margin: 8px 0 6px;
     }
 
     .credly-info p {
@@ -258,17 +250,17 @@
       transform: translateY(-3px);
     }
 
-    /* GENERAL SECTIONS */
+    /* COMMON SECTIONS */
 
     section {
-      padding: 85px 0;
+      padding: 80px 0;
     }
 
     .section-heading {
       margin-bottom: 38px;
     }
 
-    .section-heading .small-title {
+    .small-title {
       color: var(--cyan);
       text-transform: uppercase;
       font-size: 12px;
@@ -297,7 +289,7 @@
     }
 
     .card {
-      background: var(--surface);
+      background: white;
       border: 1px solid var(--border);
       border-radius: 15px;
       padding: 28px;
@@ -315,10 +307,11 @@
       font-size: 14px;
     }
 
-    .interest-list {
+    .interest-list,
+    .skill-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 9px;
       margin-top: 18px;
     }
 
@@ -328,7 +321,7 @@
       border-radius: 7px;
       background: #eef7fc;
       border: 1px solid #d5eaf5;
-      color: #1769aa;
+      color: var(--blue);
       font-size: 12px;
       font-weight: 600;
     }
@@ -355,7 +348,7 @@
     }
 
     .skill-card {
-      background: var(--surface);
+      background: white;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 25px;
@@ -388,12 +381,6 @@
       margin-bottom: 15px;
     }
 
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
     /* PROJECTS */
 
     .projects-grid {
@@ -403,7 +390,7 @@
     }
 
     .project-card {
-      background: var(--surface);
+      background: white;
       border: 1px solid var(--border);
       border-radius: 15px;
       padding: 28px;
@@ -466,7 +453,7 @@
     }
 
     .certificate-image {
-      height: 205px;
+      height: 220px;
       background: #edf3f8;
       overflow: hidden;
       cursor: pointer;
@@ -572,7 +559,7 @@
       background: white;
     }
 
-    /* CERTIFICATE MODAL */
+    /* IMAGE PREVIEW */
 
     .modal {
       display: none;
@@ -580,7 +567,7 @@
       inset: 0;
       z-index: 1000;
       padding: 25px;
-      background: rgba(10, 25, 45, .88);
+      background: rgba(10,25,45,.88);
       align-items: center;
       justify-content: center;
     }
@@ -615,7 +602,7 @@
       cursor: pointer;
     }
 
-    /* RESPONSIVE */
+    /* MOBILE */
 
     @media (max-width: 800px) {
       .about-grid,
@@ -653,7 +640,7 @@
 
       .hero {
         min-height: auto;
-        padding: 75px 0;
+        padding: 70px 0;
       }
 
       .credly-card {
@@ -670,7 +657,7 @@
       }
 
       section {
-        padding: 65px 0;
+        padding: 60px 0;
       }
 
       .contact-card {
@@ -721,11 +708,13 @@
 
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">
-            <i class="fa-solid fa-code"></i> Explore Projects
+            <i class="fa-solid fa-code"></i>
+            Explore Projects
           </a>
 
           <a href="#certificates" class="btn btn-outline">
-            <i class="fa-solid fa-award"></i> View Certificates
+            <i class="fa-solid fa-award"></i>
+            View Certificates
           </a>
         </div>
       </div>
@@ -904,12 +893,15 @@
 
       <div class="certificates-grid">
 
-        <!-- CISCO CERTIFICATE -->
+        <!-- 1. CISCO CYBERSECURITY CERTIFICATE -->
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert1.jpg')">
-            <img src="cert1.jpg"
-                 alt="Cisco Introduction to Cybersecurity Certificate">
+            <img
+              src="cert1.jpg"
+              alt="Cisco Networking Academy Introduction to Cybersecurity Certificate"
+              loading="lazy"
+            >
           </div>
 
           <div class="certificate-info">
@@ -924,12 +916,15 @@
           </div>
         </div>
 
-        <!-- LINKEDIN LEARNING CERTIFICATE -->
+        <!-- 2. LINKEDIN LEARNING CERTIFICATE -->
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert2.jpg')">
-            <img src="cert2.jpg"
-                 alt="Generative AI Certificate">
+            <img
+              src="cert2.jpg"
+              alt="Generative AI From Prompts to Partnership Certificate"
+              loading="lazy"
+            >
           </div>
 
           <div class="certificate-info">
@@ -944,12 +939,15 @@
           </div>
         </div>
 
-        <!-- AWS CERTIFICATE -->
+        <!-- 3. AWS CERTIFICATE -->
         <div class="certificate-card">
           <div class="certificate-image"
                onclick="openCertificate('cert3.jpg')">
-            <img src="cert3.jpg"
-                 alt="AWS Fundamentals of Prompt Engineering with Claude Certificate">
+            <img
+              src="cert3.jpg"
+              alt="Fundamentals of Prompt Engineering with Claude Certificate"
+              loading="lazy"
+            >
           </div>
 
           <div class="certificate-info">
@@ -984,14 +982,18 @@
         </div>
 
         <div class="contact-links">
-          <a href="https://github.com"
-             target="_blank"
-             rel="noopener noreferrer">
-            <i class="fa-brands fa-github"></i> GitHub
+          <a
+            href="https://github.com/YOUR_GITHUB_USERNAME"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-github"></i>
+            GitHub
           </a>
 
           <a href="mailto:YOUR_EMAIL@example.com">
-            <i class="fa-solid fa-envelope"></i> Email
+            <i class="fa-solid fa-envelope"></i>
+            Email
           </a>
         </div>
       </div>
@@ -1007,12 +1009,17 @@
   </footer>
 
   <!-- CERTIFICATE PREVIEW MODAL -->
-  <div class="modal" id="certificateModal"
-       onclick="closeCertificate(event)">
+  <div
+    class="modal"
+    id="certificateModal"
+    onclick="closeCertificate(event)"
+  >
     <div class="modal-content">
-      <button class="modal-close"
-              onclick="closeCertificate()"
-              aria-label="Close certificate">
+      <button
+        class="modal-close"
+        onclick="closeCertificate()"
+        aria-label="Close certificate"
+      >
         &times;
       </button>
 
